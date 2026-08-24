@@ -26,6 +26,7 @@ An Atlassian Forge app by **DataForte AB**, available on the Atlassian Marketpla
 
 - [Support](support.html)
 - [Privacy Policy](privacy.html)
+- [Security Policy](security.html)
 - [Terms of Service](terms.html)
 
 ---
