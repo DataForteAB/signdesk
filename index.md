@@ -22,6 +22,10 @@ An Atlassian Forge app by **DataForte AB**, available on the Atlassian Marketpla
 - Runs entirely on Atlassian Forge with **no external calls** — nothing about your pages leaves
   Atlassian, and there is no server to run.
 
+## Guides
+
+- [How to require approval on a Confluence page](how-to-require-page-approval.html)
+
 ## Pages
 
 - [Support](support.html)
